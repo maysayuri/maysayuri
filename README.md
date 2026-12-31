@@ -1,6 +1,3 @@
-
-README perfil GitHub
- · TXT
 <div align="center">
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0B12,50:5B21B6,100:C026D3&section=header&text=Mayara%20S.&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Estudante%20de%20Ciberseguran%C3%A7a&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Banner"/>
