@@ -1,13 +1,13 @@
 <div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0B12,50:5B21B6,100:C026D3&section=header&text=Mayara%20S.&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Estudante%20de%20Ciberseguran%C3%A7a&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Banner"/>
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=E879F9&center=true&vCenter=true&width=620&lines=Ciberseguran%C3%A7a;Pentest+em+ambiente+de+laborat%C3%B3rio;Python+e+automa%C3%A7%C3%A3o;Documentar+para+aprender" alt="Typing animation"/>
- 
+
+<a href="https://maysayuri.github.io"><img src="olho.gif" width="100%" alt="Um olho feito de código observa quem chega. Clique para entrar no site."/></a>
+
+### [Entrar na investigação →](https://maysayuri.github.io)
+
 </div>
- 
+
 <br>
- 
+
 ## ▍Sobre mim
  
 Estudo cibersegurança na prática: monto o ambiente de laboratório, executo os testes e estou aprendendo a documentar os resultados em relatório.
@@ -23,24 +23,26 @@ Estudo cibersegurança na prática: monto o ambiente de laboratório, executo os
 ## ▍Tecnologias
  
 <p>
-  <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=E879F9" alt="Python"/>
-  <img src="https://img.shields.io/badge/Bash-0D0D0D?style=flat-square&logo=gnubash&logoColor=A78BFA" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-0D0D0D?style=flat-square&logo=kalilinux&logoColor=E879F9" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=A78BFA" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=E879F9" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Markdown-0D0D0D?style=flat-square&logo=markdown&logoColor=A78BFA" alt="Markdown"/>
-  <img src="https://img.shields.io/badge/Nmap-0D0D0D?style=flat-square&labelColor=0D0D0D&color=4C1D95" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/Metasploit-0D0D0D?style=flat-square&labelColor=0D0D0D&color=4C1D95" alt="Metasploit"/>
-  <img src="https://img.shields.io/badge/Metasploitable_2-0D0D0D?style=flat-square&labelColor=0D0D0D&color=4C1D95" alt="Metasploitable 2"/>
+  <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=2DFF8C" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-0D0D0D?style=flat-square&logo=gnubash&logoColor=2DFF8C" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-0D0D0D?style=flat-square&logo=kalilinux&logoColor=2DFF8C" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Git-0D0D0D?style=flat-square&logo=git&logoColor=2DFF8C" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=flat-square&logo=github&logoColor=2DFF8C" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Markdown-0D0D0D?style=flat-square&logo=markdown&logoColor=2DFF8C" alt="Markdown"/>
+  <img src="https://img.shields.io/badge/Nmap-0D0D0D?style=flat-square&labelColor=0D0D0D&color=0F6B3A" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/Metasploit-0D0D0D?style=flat-square&labelColor=0D0D0D&color=0F6B3A" alt="Metasploit"/>
+  <img src="https://img.shields.io/badge/Metasploitable_2-0D0D0D?style=flat-square&labelColor=0D0D0D&color=0F6B3A" alt="Metasploitable 2"/>
 </p>
  
 <br>
  
 ## ▍Projetos
  
+**[maysayuri.github.io](https://maysayuri.github.io):** meu site, uma investigação interativa em seis cenas, feita em HTML, CSS e JavaScript com apoio de IA. No final, há um desafio para decifrar.
+
 **Em construção:** exploração do vsftpd 2.3.4 no Metasploitable 2, em laboratório próprio e isolado, com relatório passo a passo.
  
-<img src="https://img.shields.io/badge/pr%C3%B3ximo_projeto-em_constru%C3%A7%C3%A3o-0D0D0D?style=flat-square&labelColor=5B21B6&color=0D0D0D" alt="Em construção"/>
+<img src="https://img.shields.io/badge/pr%C3%B3ximo_projeto-em_constru%C3%A7%C3%A3o-0D0D0D?style=flat-square&labelColor=0F6B3A&color=0D0D0D" alt="Em construção"/>
  
 <br>
  
@@ -56,33 +58,9 @@ Estudo cibersegurança na prática: monto o ambiente de laboratório, executo os
  
 <br>
  
-## ▍Estatísticas
- 
-<div align="center">
- 
-<img src="https://streak-stats.demolab.com?user=maysayuri&background=0D0D0D&ring=E879F9&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E879F9&sideLabels=E5E7EB&dates=9CA3AF&border=4C1D95&locale=pt_BR" alt="Streak"/>
- 
-<br><br>
- 
-<img src="https://img.shields.io/github/followers/maysayuri?style=flat-square&labelColor=0D0D0D&color=C026D3&label=seguidores" alt="Seguidores"/>
-</div>
- 
-<br>
- 
-## ▍Contribuições
- 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maysayuri/maysayuri/output/github-snake-dark.svg" alt="Snake Contribution" width="100%"/>
-</div>
- 
-<br>
- 
 ## ▍Contato
  
 <p align="center">
-  <a href="https://br.linkedin.com/in/mayara-s-02a8bb101"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=flat-square&labelColor=5B21B6" alt="LinkedIn"/></a>
-  <a href="https://instagram.com/ah.maysayuri"><img src="https://img.shields.io/badge/Instagram-%40ah.maysayuri-0D0D0D?style=flat-square&labelColor=C026D3" alt="Instagram"/></a>
+  <a href="https://br.linkedin.com/in/mayara-s-02a8bb101"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=flat-square&labelColor=0F6B3A" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/ah.maysayuri"><img src="https://img.shields.io/badge/Instagram-%40ah.maysayuri-0D0D0D?style=flat-square&labelColor=B3202F" alt="Instagram"/></a>
 </p>
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0B0B12,50:5B21B6,100:C026D3&section=footer&text=Seguran%C3%A7a%20se%20aprende%20praticando&fontSize=20&fontColor=FFFFFF&fontAlignY=68" width="100%" alt="Rodapé"/>
- 
